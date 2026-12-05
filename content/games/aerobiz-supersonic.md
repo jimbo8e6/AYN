@@ -39,6 +39,34 @@ Once again, barely any credits here for some reason! **Kou Shibusawa** is credit
 ![Aerobiz Supersonic, front cover](/games/aerobiz-supersonic/front.jpg)
 ![Aerobiz Supersonic, back cover](/games/aerobiz-supersonic/back.jpg)
 
+So let's take a look at **Marc**'s work, there's a similar feel to this compared to the first game, you have a CEO in his office overlooking an airport and a skyline in the background. The last game had all the worlds landmarks out there, and from what I can see this does look to just be New York, I can see the twin towers, but I'm not sure that there's an airport that would have that view, JFK has no water between it and the towers, Linden is the other side of the bay so maybe it's that, or maybe I'm thinking far too much into a hand drawn piece of art from 1993 for an airport management simulator.
+
+That said, the art is nice, they're showing off all the new "Supersonic" jets, and have a cool hologram of an even flashier jet just to let everyone know the future is here!
+
+As for the back, we have the standard 4 screenshots each with some text underneath, and bullet points! This box is really spoiling me for things to pick apart, let's look at the screenshot text first:
+
+- **Set up both domestic and international routes.** - *You do indeed do that, and the screenshot is reflective of the text. Good start*
+
+- **Purchase state of the art supersonic aircraft.** - *They're really pushing that "Supersonic" thing aren't they, so it's weird they chose a screenshot of a Tupolev TU-104 for this because it wasn't remotely supersonic and was retired in 1979. Why not pick a picture of some of the actual supersonic aircraft?!*
+
+- **Review airline services at destination cities.** - *Yes, that's a fair representation.*
+
+- **Consult your executive board for advice.** - *You do this, however again the screenshot isn't from the board room section, so another odd choice!*
+
+Now on to the bullet points:
+
+- **Offer air service to over 80 major and minor cities around the globe.** - *While I didn't actually count, this does seem about right,*
+
+- **Select from four eras in aviation history including two futuristic scenarios.** - *Yup, again this is true, well done **Koei**!*
+
+- **Purchase from an extensive list of historical, supersonic, and fictitious airplanes.** - *Three for three so far!*
+
+- **Invest in business ventures such as concert halls, golf courses and amusement parks.** - *You can, these bullet points are very "safe" so far.*
+
+- **One to four player fun.** - *Five for five, but when you're just listing basic gameplay mechanics that were mostly there in the first game you can't really go wrong. Just some odd screenshot choices.*
+
+Overall I give this box my rating of - **Accurate**, but similar to the last box, some very self explanatory bullet points.
+
 ## The Press
 
 Coming soon.
