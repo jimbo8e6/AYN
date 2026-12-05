@@ -32,7 +32,7 @@ Once again there isn't a huge amount to talk about here, the music is fine for t
 
 ## The People
 
-Once again, barely any credits here for some reason! **Kou Shibusawa** is credited again as the producer, and the only other person linked to this game is the box art artist, which isn't usually a credit I see on these and we can judge his work in a moment, before that though this guy had a hell of a story. He joined the army straight out of school, served in Vietnam and became a Captain by the age of 25, he got into art after that and worked with a few NFL teams before being snapped up by gaming companies to do box art. He created the iconic art for *Galaga* on the Atari 7800 and worked on over 200 games between 1981 and 2002. So if nothing else, at least he's fairly interesting!
+Once again, barely any credits here for some reason! **Kou Shibusawa** is credited again as the producer, and the only other person linked to this game is the box art artist **Marc William Ericksen**, which isn't usually a credit I see on these and we can judge his work in a moment, before that though this guy had a hell of a story. He joined the army straight out of school, served in Vietnam and became a Captain by the age of 25, he got into art after that and worked with a few NFL teams before being snapped up by gaming companies to do box art. He created the iconic art for *Galaga* on the Atari 7800 and worked on over 200 games between 1981 and 2002. So if nothing else, at least he's fairly interesting!
 
 ## Box art
 
