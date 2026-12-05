@@ -36,7 +36,8 @@ Once again, barely any credits here for some reason! **Kou Shibusawa** is credit
 
 ## Box art
 
-Coming soon.
+![Aerobiz Supersonic, front cover](/games/aerobiz-supersonic/front.jpg)
+![Aerobiz Supersonic, back cover](/games/aerobiz-supersonic/back.jpg)
 
 ## The Press
 
