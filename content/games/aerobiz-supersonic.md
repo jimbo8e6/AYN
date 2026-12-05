@@ -69,4 +69,20 @@ Overall I give this box my rating of - **Accurate**, but similar to the last box
 
 ## The Press
 
-Coming soon.
+*Electronic Games*:
+
+> Aerobiz Supersonic is only slightly more complex than its predecessor, but no more than a good game of Monopoly or Risk. It's ideal for those individuals who enjoy good competitive strategy, and it could be a great geography lesson as well.
+>
+> **75/100**
+
+*Electronic Gaming Monthly*:
+
+> For fans of this type of game, the sequel to Aerobiz is one that allows you to enter the airline business in several eras (first jets, supersonics, etc.). This is a different type of game - one geared more toward strategy.
+>
+> **36/50**
+
+*GamePro*:
+
+> This game isn't for everyone. The plodding pace guarantee's that you're in for one long stop over. But if you know how to fly the not-so-friendly skies of the airline business, then Aerobiz Supersonic is for you.
+>
+> **3.5/5**
