@@ -8,6 +8,9 @@ region: "North America and Japan"
 genre: ["Strategy"]
 status: "played"
 score: 7
+youtube:
+  - id: "wf4tV-myLiKTu5p_"
+    label: "10 minutes of Aerobiz Supersonic. All credit to Socke on Youtube"
 verdict: "Same score as Aerobiz for mostly the same game. There's enough new little bits here, and it is the better of the two games overall so I can't knock the score down for it being overly similar, and if you're going to play one airport management game on the SNES it should be this one (so far), but if it was 1993 and you were about to shell out £60, I'd maybe reconsider."
 excerpt: "Aerobiz Supersonic is the sequel to 1992's Aerobiz. A fairly niche airport management simulator. Released a year later, does it offer enough new content to be worth the price tag?"
 ---
