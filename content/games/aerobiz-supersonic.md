@@ -2,9 +2,12 @@
 title: "Aerobiz Supersonic"
 sortTitle: "Aerobiz Supersonic"
 status: "upcoming"
+excerpt: "Aerobiz Supersonic is the sequel to 1992's Aerobiz. A fairly niche airport management simulator. Released a year later, does it offer enough new content to be worth the price tag?"
 ---
 
 ## The Game
+
+![Aerobiz Supersonic logo](/games/aerobiz-supersonic/logo.png)
 
 Coming soon.
 
