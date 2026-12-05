@@ -81,6 +81,8 @@ Overall I give this box my rating of - **Accurate**, but similar to the last box
 
 ## The Press
 
+![Aerobiz Supersonic magazine advert](/games/aerobiz-supersonic/advert.jpg)
+
 *Electronic Games*:
 
 > Aerobiz Supersonic is only slightly more complex than its predecessor, but no more than a good game of Monopoly or Risk. It's ideal for those individuals who enjoy good competitive strategy, and it could be a great geography lesson as well.
