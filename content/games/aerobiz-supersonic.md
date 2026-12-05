@@ -18,15 +18,22 @@ excerpt: "Aerobiz Supersonic is the sequel to 1992's Aerobiz. A fairly niche air
 
 *Aerobiz Supersonic* was once again developed and published by **Koei** a year after the first game was released. This game was also released on the Mega Drive/Genesis, and the PC-98. The Mega Drive release didn't come along until almost a year later.
 
+![Aerobiz Supersonic title screen](/games/aerobiz-supersonic/title.png)
+
 ### Gameplay
 
 Now this is the important bit, while I couldn't find a US catalogue advert for the game I did find a Japanese one that advertised it at 12,800 Yen, which equates to £60, so give or take some fluctuation in conversion over the years this was still a full priced release a year later, and what exactly did it offer for that?
 
 This time round you have 4 different eras to play through, past, present, and two future scenarios, and with the name "Supersonic" it's obvious they're leaning into the more high tech flight options (Although the same licensed jets are still available). While there are more scenarios to play through, ultimately the gameplay loop is the same as the first game, you make deals with airports to run flights, you buy planes, hold board meetings, and try and make more money than your opponents. The 4 player gameplay makes a return and the game is still very enjoyable, and is the version I'd recommend to any new players, but if you're looking at it from a 1993 perspective, if you'd bought *Aerobiz* last year you'd probably be a touch disappointed in *Supersonic* this year. But FIFA/EA FC still very much exist off this business model so die hard management sim fans maybe won't mind!
 
+![The scenario selection screen](/games/aerobiz-supersonic/scenario.png)
+![Purchasing aircraft](/games/aerobiz-supersonic/buy.png)
+
 ### Graphics
 
 The graphics have had a bit of an overhaul, and what's there does look nicer, but similar to the last game there isn't a huge amount graphically to talk about. One thing I will say is the icons at the bottom of the screen have no text indicators to say what they are, I know you'd have the manual back in the day, and it's very much a "me" problem, but I did find myself wishing a text tooltip would pop up if I kept an icon highlighted to tell me what it meant without having to go into each one every time.
+
+![The world map](/games/aerobiz-supersonic/map.png)
 
 ### Sound & Music
 
