@@ -20,17 +20,27 @@ excerpt: "Air Cavalry is a \"mode 7\" 3D helicopter action flight simulator. The
 
 It was published by **Cybersoft** who we last saw in *Adventures of Yogi Bear*, and will see again 4 more times on this journey, covering every single one of the 6 games they published.
 
+![Air Cavalry title screen](/games/air-cavalry/title.png)
+
 ### Gameplay
 
 Imagine *A.S.P* with a fully 3D looking environment, and using helicopters instead of planes and you have a very similar game. You're given a mission, a map that shows your targets, a load out, and off you go. Unfortunately the game doesn't play anywhere near as well as *A.S.P*, the controls are fine for the most part, you can increase and decrease speed and height, you can fire your weapon and you can change your weapon. The problem with this game is the 3D, it looks nice, but it falls apart when you actually come to play. Targets in the distance are a brown blob, and while you do lock on from a fair distance out you have a limited amount of rockets and a certain amount of specific targets you need to take out to end the mission. So you fly about looking for the targets, all the while tanks and anti aircraft guns are shooting you with almost perfect accuracy. The damage system is quite interesting in that certain systems will get damaged and cause issues changing height or speed, or even stop your weapons from working or locking on. The problem is the execution around that, you're guaranteed to get damaged as you fly about, and you have to fly about to try and find the targets you need to destroy. Your cannons don't seem to damage many enemies unless you're right on them, but if you're right on them they absolutely shred your health.
 
+![The mission briefing screen](/games/air-cavalry/briefing.png)
+![Selecting your loadout](/games/air-cavalry/loadout.png)
+
 The second mission tasks you with taking out 8 anti aircraft guns, you know what you don't use to destroy anti aircraft guns? Aircraft! By the time you get close enough to let a rocket off they've already hit you a dozen times, then you have to fly over a field of tanks to find the next one and you can't really waste rockets on them because you need to make sure you have some left for the AA guns. It's a frustrating gameplay loop that quite often is governed by luck rather than skill and as such, I didn't complete this game. The first few missions told me everything I needed to know, and after a quick browse through a gameplay video on YouTube it turns out I was right, and the rest of the game is basically the same.
+
+![In-flight gameplay](/games/air-cavalry/gameplay1.png)
+![More in-flight gameplay](/games/air-cavalry/gameplay2.png)
 
 ### Graphics
 
 This is a difficult one, because on one hand the game does look quite nice in motion, the helicopter is nicely modelled and moves smoothly and looks quite nicely 3D, however the ground is just this weird morphing and stretching canvas that is how the Mode 7 system works, but just doesn't look as nice compared to the 3D model of the helicopter. The enemy models are fine, but not as detailed as the helicopter and also have a habit of morphing and stretching with the ground underneath you as you fly to give the impression of a horizon and perspective, it just doesn't quite land as a whole. You also have to consider this was 1995, nearing the end of the SNES life cycle. The Saturn had been released and the PS1 was just round the corner and 3D graphics were about to take the world by storm, compared to a *Virtua Fighter* or a *Ridge Racer*, the 3D here ends up looking fairly amateur.
 
 The single player mode has half of the screen taken up by your cockpit which makes the playing screen a bit too small as well. The cockpit looks nice and has all the warning lights and enemy information on it, but the option of a full screen would be nice, this does seem to be a SNES thing though, I know a lot of racing games, *Mario Kart* included, were split screen whether you were playing single player or multiplayer and it's a trend I'm glad got left behind in the era!
+
+![The cockpit view during gameplay](/games/air-cavalry/murrrica.png)
 
 ### Sound & Music
 
