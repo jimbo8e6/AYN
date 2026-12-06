@@ -8,6 +8,9 @@ region: "North America and Europe"
 genre: ["Action", "Shoot 'em up"]
 status: "played"
 score: 3
+youtube:
+  - id: "cpL_rE4lGOYA0PMO"
+    label: "The intro to Air Cavalry. All credit to RetroNick on Youtube"
 verdict: "The smooth 3D helicopter models don't do enough to make this game one to go back to. The game feels like they started out with a concept, put it together, and then decided to release it. Can't recommend it unfortunately."
 excerpt: "Air Cavalry is a \"mode 7\" 3D helicopter action flight simulator. The Mode 7 3D effect shines, but does anything else?"
 ---
