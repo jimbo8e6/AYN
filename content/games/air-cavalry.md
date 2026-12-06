@@ -62,4 +62,30 @@ Overall I give this box my rating of - **Technically accurate**, not that it rea
 
 ## The Press
 
-Coming soon.
+*GamePro*:
+
+> Easy targeting and non-moving enemies make this a better game for rookies than veterans. Whatever your rank, if you're looking for a solid shooter, Air Cavalry comes to the rescue.
+>
+> **3.5/5**
+
+*Electronic Gaming Monthly*:
+
+> Air Cavalry is for those who want a simulation game, but don't have the patience. You won't have much patience left anyway after playing this one a few times. It's just way too easy to get shot. Not having chaff or radar jammers to ward off enemy attacks just makes it that much harder. Also, you can pretty much just fly around and lock on to every vehicle and fire the missiles and gun, but again, you get blasted too much. The only saving grace is a nifty two-player game.
+>
+> **23.5/40**
+
+*Game Players*:
+
+> There is a certain 'no-brain' fun to it, in spite of all the problems and it does have a two-player split screen mode. Flying against another player makes it a little more exciting, but overall it's never better than average.
+>
+> **52/100**
+
+*Computer & Video Games*:
+
+> Three years ago Air Cavalry might have aroused my curiosity slightly, but in these days of Tekkens and Daytonas a bit of jerky Mode 7 doesn't cut the mustard I'm afraid. It'd be all right if there was any real playability to it, but there simply isn't. There's just a lot of seemingly aimless flying around and using the computer-targeted weapons to destroy unthreatening-looking tanks and trucks. Not something I can bring myself to recommend.
+>
+> **47/100**
+
+*Next Generation*:
+
+> **2/5**
