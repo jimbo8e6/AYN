@@ -52,6 +52,14 @@ Not the most eventful group of people, but at least this game actually had a lis
 ![Air Cavalry, EU front cover](/games/air-cavalry/frontEU.jpg)
 ![Air Cavalry, back cover](/games/air-cavalry/back.jpg)
 
+I had to include both the US and European box art for this despite the main image being identical just to highlight the logo choices. The European one is miles better! Look at the US one, who made that decision? Boring white text with a slight smear effect. I really like the logo for the European version, the dog tag style with bullet holes in, it's a really smart design for an others dull front cover. I get that it's cool to walk away from explosions, and flying away from explosions usually fits that bill as well, but when you're so zoomed into the explosion it could just as easily be the surface of the sun or the inside of a pumpkin, it loses some of its intended effect.
+
+I don't think it would really have caught my attention as a lad, and thank god, because I would've been so disappointed when I got the game home.
+
+As for the back we have our standard four screenshots, and they're fine, one screen shows off the multiplayer, the others the single player, tells you pretty much what to expect when you boot up the game. No bullet points this time and the blurb does fairly accurately describe the game so there isn't much more to say.
+
+Overall I give this box my rating of - **Technically accurate**, not that it really makes any particular claims other than the bare minimum.
+
 ## The Press
 
 Coming soon.
