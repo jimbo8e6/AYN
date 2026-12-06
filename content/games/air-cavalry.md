@@ -36,7 +36,15 @@ The sound is alright, the guns sound fairly punchy, there are voices shouting ov
 
 ## The People
 
-Coming soon.
+A lot of the people that worked on this game were essentially **Synergistic Software** lifers that worked on pretty much everything they put out, there are a couple of exceptions however.
+
+Some of the art in the game was done by **Jeremy Jones** who started out at **Synergistic** before eventually moving on to **Microsoft** and putting some of his art talents to good use in *Forza Motorsport 2*, and also providing some voice talent to the Xbox version of *Jet Set Radio*.
+
+**Kirt Lemons** was another one of the game's artists and went on to become the project manager for the Xbox port of *Doom 3*, and has produced some *Madden* and *Tiger Woods* games.
+
+The only other minor thing of note was the art director, **Steve Curran**, who had done various games before this, a lot of gameshow adaptations for consoles, and then after this was one of the stunt performers for the 1998 live action *X-Files* game, and then never worked in the industry again. Hope he didn't hurt himself!
+
+Not the most eventful group of people, but at least this game actually had a list to work with!
 
 ## Box art
 
