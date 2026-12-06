@@ -6,7 +6,9 @@ publisher: "Cybersoft"
 released: "1995"
 region: "North America and Europe"
 genre: ["Action", "Shoot 'em up"]
-status: "upcoming"
+status: "played"
+score: 3
+verdict: "The smooth 3D helicopter models don't do enough to make this game one to go back to. The game feels like they started out with a concept, put it together, and then decided to release it. Can't recommend it unfortunately."
 excerpt: "Air Cavalry is a \"mode 7\" 3D helicopter action flight simulator. The Mode 7 3D effect shines, but does anything else?"
 ---
 
