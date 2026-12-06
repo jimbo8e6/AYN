@@ -48,7 +48,9 @@ Not the most eventful group of people, but at least this game actually had a lis
 
 ## Box art
 
-Coming soon.
+![Air Cavalry, US front cover](/games/air-cavalry/frontUSA.jpg)
+![Air Cavalry, EU front cover](/games/air-cavalry/frontEU.jpg)
+![Air Cavalry, back cover](/games/air-cavalry/back.jpg)
 
 ## The Press
 
