@@ -53,6 +53,40 @@ A fairly strong team behind this game, which is probably an indication as to why
 ![Al Unser Jr's Road to the Top, front cover](/games/al-unser-jrs-road-to-the-top/front.jpg)
 ![Al Unser Jr's Road to the Top, back cover](/games/al-unser-jrs-road-to-the-top/back.jpg)
 
+For a racing fan it's a pretty solid effort on the front, I like the logo, the artwork is nice, you've got **Al** with his helmet on there, and him driving his Indycar underneath, a chequered flag, pretty much everything you could ask for for a racing game, it would've caught my eye in the video store for sure.
+
+As for the back we have another box with bullet points and descriptions under the images, but how accurate are they? Firstly, before any bullet points we have a warning label!
+
+> "Warning: Intense racing action! Do not play game if you can't handle the speed. Guts required."
+
+It's the age old reverse psychology sales technique, don't play this game, you can't handle it! I've got to respect the attempt. Then the description of the game, fairly well written and explains what you need to know well.
+
+Followed by my favourite:
+
+- **Go-Karts on twisting dirt tracks.** - *I have an issue with it already, the Go Kart tracks aren't dirt tracks, they're tarmac. The edges may be dirt on some, but they're not "dirt tracks" don't fall at the first hurdle, please!*
+
+- **Souped-up snowmobiles on slippery snow courses.** - *They earned one back here, this is true.*
+
+- **Hot high-horsepower IROC racers.** - *Again, technically true but I feel like these bullet points are just telling you the different car classes.*
+
+- **Indy cars on the fastest tracks of all!** - *Okay, yeah that's just what they're doing, that's a shame.*
+
+They do miss out the Pikes Peak part in the bullet points but they add separately at the bottom "Race hard and place high to take on the ultimate challenge of Pikes Peak!" Which almost makes it sound like it's the big finale of the game, but you do a Pikes Peak time trial after every single race class.
+
+Now looking at the images and I'm seeing a theme:
+
+*Screaming' Kart action on the tight curves!*
+
+*Speeding through the snow and ice head to head!*
+
+*They look like the hottest street machines and they move like lightning!*
+
+*Learn the turns or you'll never make it to the top!*
+
+Again, it's just going through the different race classes, although I'm glad they managed to sneak in a two player screenshot while they did it.
+
+Overall I give this box my rating of - **Mostly accurate**. Just the dirt track comment really, unfortunately it's just another one of those "safe" boxes that just tells you the most basic stuff. It's fine though, I suppose there's not much more to say.
+
 ## The Press
 
 Coming soon.
