@@ -50,7 +50,8 @@ A fairly strong team behind this game, which is probably an indication as to why
 
 ## Box art
 
-Coming soon.
+![Al Unser Jr's Road to the Top, front cover](/games/al-unser-jrs-road-to-the-top/front.jpg)
+![Al Unser Jr's Road to the Top, back cover](/games/al-unser-jrs-road-to-the-top/back.jpg)
 
 ## The Press
 
