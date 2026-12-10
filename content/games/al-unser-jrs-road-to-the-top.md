@@ -89,4 +89,12 @@ Overall I give this box my rating of - **Mostly accurate**. Just the dirt track 
 
 ## The Press
 
-Coming soon.
+> If you're not a pro racer who's used to great games such as Nigel Mansell, jump into Little Al's unusual cockpits. Then just go, speed racer, go!
+
+**GamePro** - 4/5
+
+> Road to the Top is a mediocre racing game. The most interesting thing is the snowmobile racing - you can get airborne by hitting icy bumps. Simplistic controls, limited options: Little Al's game is best for youngsters only.
+
+**Video Games & Computer Entertainment** - 6/10
+
+The majority of reviews for this game seemed to be from German publications but no one gave it as high of a score as **GamePro**, and most were more like **Video Games & Computer Entertainment**.
