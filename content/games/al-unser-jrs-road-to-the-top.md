@@ -38,7 +38,15 @@ The sound is about what you'd expect, engines, tyres screeching, bangs and crash
 
 ## The People
 
-Coming soon.
+**Paul Wilkinson** was one of the minds behind the music for this game, and he ended up doing audio for *Sim City 3000*, *The Sims*, and various Sims expansions, but also did programming for *Sim City 4* and *The Sims 2*.
+
+**Marc Baril** was the other person involved in the music and SFX for the game, and he must have stuck with **Radical** because he was the lead composer for *The Simpsons Hit & Run*, which obviously had amazing music, it's The Simpsons! He also did the music for the PS3 Kart game *Modnation Racers*, and was a composer for a game in 2024 so he managed to survive the downfall of **Radical** thankfully.
+
+**Chris Lipmann** was the lead programmer, and after this he almost exclusively worked on *NHL* games (**Radical** were a Canadian company so this tracks I suppose!) Then after *NHL 07* he disappeared for a while before coming back to be the physics programmer on *Sleeping Dogs*, a fantastic open world GTA like, before again disappearing from the video game world.
+
+As for the graphics, **Vince Joly** has a pretty interesting career, this was the first game he worked on in an art capacity, he also moved on to a bunch of *NHL* games, *Pac-Man World*, a game called *NARC* on PS2 and Xbox, before suddenly being dropped into the animation lead of *Metroid Prime 3*, the art director for *Donkey Kong Country Returns*, and *Mario Kart 7*, before becoming the creative director for *Donkey Kong Country: Tropical Freeze*, and those are all beautiful games, so the guy knows what he's doing!
+
+A fairly strong team behind this game, which is probably an indication as to why I enjoyed it so much.
 
 ## Box art
 
