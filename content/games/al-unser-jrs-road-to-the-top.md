@@ -6,7 +6,9 @@ publisher: "The Software Toolworks"
 released: "1994"
 region: "North America and Europe"
 genre: ["Racing"]
-status: "upcoming"
+status: "played"
+score: 7
+verdict: "Al Unser Jr's Road to the Top ultimately is a fairly mediocre racing game, but it's so competently put together, runs smoothly, and very rarely frustrated me that it has to get props for that. Maybe laying £60 out for it in 1994 would have been a touch disappointing, but nowadays there's no reason not to give it a try!"
 excerpt: "Al Unser Jr's Road to the Top is the first racing game of the list so far, and offers a nice balance of arcade and simulation. As much simulation as you can expect from a Super Nintendo anyway!"
 ---
 
