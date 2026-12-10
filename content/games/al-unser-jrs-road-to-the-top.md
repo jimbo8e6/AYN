@@ -6,6 +6,8 @@ status: "upcoming"
 
 ## The Game
 
+![Al Unser Jr's Road to the Top logo](/games/al-unser-jrs-road-to-the-top/logo.png)
+
 Coming soon.
 
 ### Gameplay
