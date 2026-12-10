@@ -6,6 +6,9 @@ publisher: "The Software Toolworks"
 released: "1994"
 region: "North America and Europe"
 genre: ["Racing"]
+youtube:
+  - id: "PTy4-01eW_vPou9u"
+    label: "10 minutes of gameplay in 4K. All credit to Socke on YouTube"
 status: "played"
 score: 7
 verdict: "Al Unser Jr's Road to the Top ultimately is a fairly mediocre racing game, but it's so competently put together, runs smoothly, and very rarely frustrated me that it has to get props for that. Maybe laying £60 out for it in 1994 would have been a touch disappointing, but nowadays there's no reason not to give it a try!"
